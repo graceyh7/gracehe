@@ -97,7 +97,7 @@ social:
   - icon: graduation-cap # Alternatively, use `google-scholar` icon from `ai` icon pack
   - icon: github
     icon_pack: fab
-    link: https://github.com/Lindaaa8
+    link: https://github.com/graceyh7
   - icon: linkedin
     icon_pack: fab
     link: https://www.linkedin.com/in/yixuan7/
